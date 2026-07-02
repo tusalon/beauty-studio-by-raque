@@ -1,0 +1,22 @@
+{
+  "name": "Beauty Studio by Raque",
+  "short_name": "Beauty",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/beauty-studio-by-raque/",
+  "scope": "/beauty-studio-by-raque/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/beauty-studio-by-raque/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/beauty-studio-by-raque/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
